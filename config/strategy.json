@@ -1,0 +1,38 @@
+{
+  "symbol": "XAUUSDm",
+  "timezone": "Africa/Nairobi",
+  "magic_number": 20261127,
+  "risk_percent": 0.005,
+  "min_rr": 2.0,
+  "dry_run": true,
+  "poll_seconds": 10,
+  "killzones": [
+    {
+      "name": "London",
+      "start": "10:00",
+      "end": "13:00"
+    },
+    {
+      "name": "NewYork",
+      "start": "15:00",
+      "end": "18:00"
+    }
+  ],
+  "news": {
+    "buffer_minutes": 15,
+    "fetch_forexfactory": true,
+    "manual_news_eat": [
+      "2026-11-26 16:30"
+    ]
+  },
+  "levels": {
+    "sell_side_liquidity": 3505.0,
+    "range_high": 3575.0,
+    "range_low": 3512.0,
+    "sell_zone_low": 3545.0,
+    "sell_zone_high": 3560.0,
+    "buy_target": 3565.0,
+    "sell_target": 3505.0,
+    "sl_buffer": 3.0
+  }
+}
